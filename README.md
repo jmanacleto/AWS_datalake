@@ -1,15 +1,8 @@
-# Documentação do Código
+> *English README for recruiters & ATS — Notebook de estudo de ingestão no AWS S3.*
 
-## Descrição Geral
-Este script Python realiza as seguintes tarefas:
-1. Cria um diretório chamado `data` para armazenar arquivos CSV.
-2. Faz o download de arquivos CSV a partir de URLs especificadas e salva esses arquivos no diretório `data`.
-3. Lê os arquivos CSV usando a biblioteca `pandas` e armazena os DataFrames em um dicionário.
-4. Configura uma sessão AWS utilizando as credenciais fornecidas.
-5. Cria um arquivo de texto local e o faz upload para um bucket S3.
+# AWS S3 Ingestion Study Notebook
 
-## Estrutura do Código
+A foundational **study notebook** (`Pipeline_AWS.ipynb`) practicing CSV ingestion from URLs with `pandas` and uploading files to an **Amazon S3** bucket via `boto3`.
 
-### Criação de Diretório
-```python
-!mkdir -p data
+- **Stack:** Python · Pandas · boto3 · AWS S3
+- **Scope / Limitations:** Introductory cloud-storage exercise; requires local AWS credentials (`AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` via environment variables) and is not a production Data Lakehouse.
